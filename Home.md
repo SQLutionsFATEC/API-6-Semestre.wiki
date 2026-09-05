@@ -10,13 +10,13 @@ A documentação está organizada em duas dimensões principais, cada uma compos
 ### DevOps
 Centraliza as práticas de infraestrutura, automação de testes, pipelines de deploy e monitoramento para assegurar a estabilidade e a entrega contínua.
 
-* [Documentation](#)
+* [Documentation](https://github.com/SQLutionsFATEC/API-6-Semestre/wiki/DevOps-%E2%80%90-Documentation)
 ---
 
 ### Processo
 Reúne orientações para padronizar o desenvolvimento, melhorar a organização do trabalho e garantir maior qualidade nas entregas.
 
-* [Documentation](#)
+* [Documentation](https://github.com/SQLutionsFATEC/API-6-Semestre/wiki/Processo-%E2%80%90-Documentation)
 
 * **Back-end Technical Documentation**:
   * [Project Setup & Run (Django/README)](#)
@@ -34,9 +34,9 @@ Todo o material destinado ao entendimento e estruturação do produto final deve
 
 ## Documentação para o Cliente
 
-Seguindo a mesma premissa da Dimensão de Produto, os materiais elaborados para o cliente (manuais, guias de uso, diagramas, *scripts* de banco e demais artefatos de entrega) devem ser consolidados no repositório [`docs`](https://github.com/SQLutions-FATEC/API-5-Semestre/tree/main/docs).
+Seguindo a mesma premissa da Dimensão de Produto, os materiais elaborados para o cliente (manuais, guias de uso, diagramas, *scripts* de banco e demais artefatos de entrega) devem ser consolidados no repositório [`docs`](#).
 
-Dessa forma, a Wiki atua exclusivamente como a base de conhecimento sobre a operação interna da equipe (processos e DevOps), enquanto o repositório [`docs`](https://github.com/SQLutions-FATEC/API-5-Semestre/tree/main/docs) abriga os entregáveis finais.
+Dessa forma, a Wiki atua exclusivamente como a base de conhecimento sobre a operação interna da equipe (processos e DevOps), enquanto o repositório [`docs`](#) abriga os entregáveis finais.
 
 ---
 
@@ -50,5 +50,5 @@ Atuar como uma base centralizada de conhecimento técnico e estratégico, regist
 
 Todos os documentos seguem o Padrão de Documentação da equipe SQLutions, descrito nas páginas:
 
-* [Documentation - DevOps](#)
-* [Documentation - Processo](#)
+* [Documentation - DevOps](https://github.com/SQLutionsFATEC/API-6-Semestre/wiki/DevOps-%E2%80%90-Documentation)
+* [Documentation - Processo](https://github.com/SQLutionsFATEC/API-6-Semestre/wiki/Processo-%E2%80%90-Documentation)

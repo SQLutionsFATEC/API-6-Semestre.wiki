@@ -684,7 +684,7 @@ describe('Alert', () => {
 
 ```bash
 # Desenvolvimento (só unitários)
-pytest api/tests_unit/ etl/tests_unit/ -v
+pytest api/tests_unit/ -v
 
 # Suite completa
 pytest
@@ -713,7 +713,7 @@ pytest -s
 pytest --lf
 
 # Cobertura
-pytest --cov=api --cov=etl --cov-report=html
+pytest --cov=api --cov-report=html
 ```
 
 ### 3.2 Padrão de Nomenclatura
